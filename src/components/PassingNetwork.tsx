@@ -76,12 +76,12 @@ export default function PassingNetwork({ passes, selectedMatchId }: PassingNetwo
   const edgeWidthScale = d3.scaleLinear().domain([4, maxEdgeCount]).range([0.5, 4]);
 
   return (
-    <div className="bg-ocean-surface rounded-lg p-4">
+    <div className="bg-ocean-surface rounded-lg p-3">
       <h3 className="text-mint text-xs font-semibold uppercase tracking-widest mb-3">
         Passing Network
       </h3>
       {selectedMatchId === null ? (
-        <div className="flex items-center justify-center h-48 text-muted text-sm">
+        <div className="flex items-center justify-center h-[280px] text-muted text-sm">
           Select a match to view passing network
         </div>
       ) : (

@@ -35,7 +35,7 @@ export default function Dashboard() {
 
   return (
     <div className="min-h-screen px-6 py-8">
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-6xl">
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-8">
           <div>

@@ -111,7 +111,7 @@ export default function Pitch({ half = "full", children, className }: PitchProps
       viewBox={`0 0 ${viewWidth} ${viewHeight}`}
       className={className}
       preserveAspectRatio="xMidYMid meet"
-      style={{ width: "100%", height: "100%" }}
+      style={{ width: "100%", maxHeight: half === "attacking" ? "400px" : "320px" }}
     >
       <g transform={`translate(${PADDING - xMin}, ${PADDING})`}>
         {children}

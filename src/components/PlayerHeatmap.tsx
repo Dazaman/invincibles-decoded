@@ -57,7 +57,7 @@ export default function PlayerHeatmap({
     .domain([0, bins.maxCount || 1]);
 
   return (
-    <div className="bg-ocean-surface rounded-lg p-4">
+    <div className="bg-ocean-surface rounded-lg p-3">
       <h3 className="text-mint text-xs font-semibold uppercase tracking-widest mb-3">
         Player Heatmap
         {selectedPlayer && (

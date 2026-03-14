@@ -28,7 +28,7 @@ export default function ShotMap({ shots, selectedMatchId, selectedPlayer }: Shot
   const opacityScale = d3.scaleLinear().domain([0, 1]).range([0.4, 0.9]);
 
   return (
-    <div className="bg-ocean-surface rounded-lg p-4">
+    <div className="bg-ocean-surface rounded-lg p-3">
       <h3 className="text-mint text-xs font-semibold uppercase tracking-widest mb-3">
         Shot Map
       </h3>
