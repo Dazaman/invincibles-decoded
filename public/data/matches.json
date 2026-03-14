@@ -1,0 +1,344 @@
+[
+  {
+    "match_id": 3749493,
+    "date": "2003-08-16",
+    "home_team": "Arsenal",
+    "away_team": "Everton",
+    "home_score": 2,
+    "away_score": 1,
+    "arsenal_home": true
+  },
+  {
+    "match_id": 3749358,
+    "date": "2003-08-24",
+    "home_team": "Middlesbrough",
+    "away_team": "Arsenal",
+    "home_score": 0,
+    "away_score": 4,
+    "arsenal_home": false
+  },
+  {
+    "match_id": 3749108,
+    "date": "2003-08-27",
+    "home_team": "Arsenal",
+    "away_team": "Aston Villa",
+    "home_score": 2,
+    "away_score": 0,
+    "arsenal_home": true
+  },
+  {
+    "match_id": 3749454,
+    "date": "2003-08-31",
+    "home_team": "Manchester City",
+    "away_team": "Arsenal",
+    "home_score": 1,
+    "away_score": 2,
+    "arsenal_home": false
+  },
+  {
+    "match_id": 3749296,
+    "date": "2003-09-13",
+    "home_team": "Arsenal",
+    "away_team": "Portsmouth",
+    "home_score": 1,
+    "away_score": 1,
+    "arsenal_home": true
+  },
+  {
+    "match_id": 3749552,
+    "date": "2003-09-21",
+    "home_team": "Manchester United",
+    "away_team": "Arsenal",
+    "home_score": 0,
+    "away_score": 0,
+    "arsenal_home": false
+  },
+  {
+    "match_id": 3749528,
+    "date": "2003-09-26",
+    "home_team": "Arsenal",
+    "away_team": "Newcastle United",
+    "home_score": 3,
+    "away_score": 2,
+    "arsenal_home": true
+  },
+  {
+    "match_id": 3749253,
+    "date": "2003-10-04",
+    "home_team": "Liverpool",
+    "away_team": "Arsenal",
+    "home_score": 1,
+    "away_score": 2,
+    "arsenal_home": false
+  },
+  {
+    "match_id": 3749079,
+    "date": "2003-10-18",
+    "home_team": "Arsenal",
+    "away_team": "Chelsea",
+    "home_score": 2,
+    "away_score": 1,
+    "arsenal_home": true
+  },
+  {
+    "match_id": 3749526,
+    "date": "2003-10-26",
+    "home_team": "Charlton Athletic",
+    "away_team": "Arsenal",
+    "home_score": 1,
+    "away_score": 1,
+    "arsenal_home": false
+  },
+  {
+    "match_id": 3749346,
+    "date": "2003-11-01",
+    "home_team": "Leeds United",
+    "away_team": "Arsenal",
+    "home_score": 1,
+    "away_score": 4,
+    "arsenal_home": false
+  },
+  {
+    "match_id": 3749196,
+    "date": "2003-11-08",
+    "home_team": "Arsenal",
+    "away_team": "Tottenham Hotspur",
+    "home_score": 2,
+    "away_score": 1,
+    "arsenal_home": true
+  },
+  {
+    "match_id": 3749434,
+    "date": "2003-11-22",
+    "home_team": "Birmingham City",
+    "away_team": "Arsenal",
+    "home_score": 0,
+    "away_score": 3,
+    "arsenal_home": false
+  },
+  {
+    "match_id": 3749192,
+    "date": "2003-11-30",
+    "home_team": "Arsenal",
+    "away_team": "Fulham",
+    "home_score": 0,
+    "away_score": 0,
+    "arsenal_home": true
+  },
+  {
+    "match_id": 3749590,
+    "date": "2003-12-06",
+    "home_team": "Leicester City",
+    "away_team": "Arsenal",
+    "home_score": 1,
+    "away_score": 1,
+    "arsenal_home": false
+  },
+  {
+    "match_id": 3749360,
+    "date": "2003-12-14",
+    "home_team": "Arsenal",
+    "away_team": "Blackburn Rovers",
+    "home_score": 1,
+    "away_score": 0,
+    "arsenal_home": true
+  },
+  {
+    "match_id": 3749278,
+    "date": "2003-12-20",
+    "home_team": "Bolton Wanderers",
+    "away_team": "Arsenal",
+    "home_score": 1,
+    "away_score": 1,
+    "arsenal_home": false
+  },
+  {
+    "match_id": 3749522,
+    "date": "2003-12-26",
+    "home_team": "Arsenal",
+    "away_team": "Wolverhampton Wanderers",
+    "home_score": 3,
+    "away_score": 0,
+    "arsenal_home": true
+  },
+  {
+    "match_id": 3749310,
+    "date": "2003-12-29",
+    "home_team": "Southampton",
+    "away_team": "Arsenal",
+    "home_score": 0,
+    "away_score": 1,
+    "arsenal_home": false
+  },
+  {
+    "match_id": 3749117,
+    "date": "2004-01-07",
+    "home_team": "Everton",
+    "away_team": "Arsenal",
+    "home_score": 1,
+    "away_score": 1,
+    "arsenal_home": false
+  },
+  {
+    "match_id": 3749153,
+    "date": "2004-01-10",
+    "home_team": "Arsenal",
+    "away_team": "Middlesbrough",
+    "home_score": 4,
+    "away_score": 1,
+    "arsenal_home": true
+  },
+  {
+    "match_id": 3749133,
+    "date": "2004-01-18",
+    "home_team": "Aston Villa",
+    "away_team": "Arsenal",
+    "home_score": 0,
+    "away_score": 2,
+    "arsenal_home": false
+  },
+  {
+    "match_id": 3749233,
+    "date": "2004-02-01",
+    "home_team": "Arsenal",
+    "away_team": "Manchester City",
+    "home_score": 2,
+    "away_score": 1,
+    "arsenal_home": true
+  },
+  {
+    "match_id": 3749052,
+    "date": "2004-02-07",
+    "home_team": "Wolverhampton Wanderers",
+    "away_team": "Arsenal",
+    "home_score": 1,
+    "away_score": 3,
+    "arsenal_home": false
+  },
+  {
+    "match_id": 3749631,
+    "date": "2004-02-10",
+    "home_team": "Arsenal",
+    "away_team": "Southampton",
+    "home_score": 2,
+    "away_score": 0,
+    "arsenal_home": true
+  },
+  {
+    "match_id": 3749276,
+    "date": "2004-02-21",
+    "home_team": "Chelsea",
+    "away_team": "Arsenal",
+    "home_score": 1,
+    "away_score": 2,
+    "arsenal_home": false
+  },
+  {
+    "match_id": 3749642,
+    "date": "2004-02-28",
+    "home_team": "Arsenal",
+    "away_team": "Charlton Athletic",
+    "home_score": 2,
+    "away_score": 1,
+    "arsenal_home": true
+  },
+  {
+    "match_id": 3749465,
+    "date": "2004-03-13",
+    "home_team": "Blackburn Rovers",
+    "away_team": "Arsenal",
+    "home_score": 0,
+    "away_score": 2,
+    "arsenal_home": false
+  },
+  {
+    "match_id": 3749403,
+    "date": "2004-03-20",
+    "home_team": "Arsenal",
+    "away_team": "Bolton Wanderers",
+    "home_score": 2,
+    "away_score": 1,
+    "arsenal_home": true
+  },
+  {
+    "match_id": 3749246,
+    "date": "2004-03-28",
+    "home_team": "Arsenal",
+    "away_team": "Manchester United",
+    "home_score": 1,
+    "away_score": 1,
+    "arsenal_home": true
+  },
+  {
+    "match_id": 3749448,
+    "date": "2004-04-09",
+    "home_team": "Arsenal",
+    "away_team": "Liverpool",
+    "home_score": 4,
+    "away_score": 2,
+    "arsenal_home": true
+  },
+  {
+    "match_id": 3749431,
+    "date": "2004-04-11",
+    "home_team": "Newcastle United",
+    "away_team": "Arsenal",
+    "home_score": 0,
+    "away_score": 0,
+    "arsenal_home": false
+  },
+  {
+    "match_id": 3749453,
+    "date": "2004-04-16",
+    "home_team": "Arsenal",
+    "away_team": "Leeds United",
+    "home_score": 5,
+    "away_score": 0,
+    "arsenal_home": true
+  },
+  {
+    "match_id": 3749068,
+    "date": "2004-04-25",
+    "home_team": "Tottenham Hotspur",
+    "away_team": "Arsenal",
+    "home_score": 2,
+    "away_score": 2,
+    "arsenal_home": false
+  },
+  {
+    "match_id": 3749462,
+    "date": "2004-05-01",
+    "home_team": "Arsenal",
+    "away_team": "Birmingham City",
+    "home_score": 0,
+    "away_score": 0,
+    "arsenal_home": true
+  },
+  {
+    "match_id": 3749274,
+    "date": "2004-05-04",
+    "home_team": "Portsmouth",
+    "away_team": "Arsenal",
+    "home_score": 1,
+    "away_score": 1,
+    "arsenal_home": false
+  },
+  {
+    "match_id": 3749603,
+    "date": "2004-05-09",
+    "home_team": "Fulham",
+    "away_team": "Arsenal",
+    "home_score": 0,
+    "away_score": 1,
+    "arsenal_home": false
+  },
+  {
+    "match_id": 3749257,
+    "date": "2004-05-15",
+    "home_team": "Arsenal",
+    "away_team": "Leicester City",
+    "home_score": 2,
+    "away_score": 1,
+    "arsenal_home": true
+  }
+]
